@@ -1,0 +1,74 @@
+body.light-mode {
+  background: linear-gradient(to right, #c86e6e, #4d9dd3); 
+  color: #212529;
+}
+
+body.dark-mode {
+  background: linear-gradient(to right, #1c1c1c, #442121); 
+  color: #e7e7e7;
+}
+body.dark-mode {
+  color: white;
+}
+  
+  .calendar td,
+  .calendar th {
+    width: 14.28%;
+    height: 50px;
+    text-align: center;
+    vertical-align: top;
+    border: 2px solid #517ed7;
+    cursor: pointer;
+  }
+  
+  .calendar th {
+    background-color: rgb(93, 93, 170);
+  }
+  
+  .today {
+    background-color: rgb(106, 216, 176)!important;
+    color: white !important;
+    border-radius: 20%;
+  }
+  
+  .selected-date {
+    border: 2px solid #3d46ef;
+    background-color: #0c529d !important;
+    color: white !important;
+    border-radius: 20%;
+  }
+  
+  .calendar .badge {
+    font-size: 0.65rem;
+    background-color: #4eb2ff;
+    color: white;
+    margin-top: 4px;
+    display: block;
+  }
+  #addBtn {
+    background-color: #28a745;     
+    border: none;                  
+    color: rgb(245, 245, 245);               
+    width: 230px;
+    height: 80px;
+    border-radius: 8px;         
+    transition: background-color 0.3s ease;
+  }
+
+  
+  #addBtn:hover {
+    background-color: #2e2c65;     
+  }
+  
+  .navbar a {
+      float: left;
+      color: white;
+      text-align: center;
+      padding: 12px 20px;
+      text-decoration :underline;
+      font-size: 17px;
+      border-radius: 10px;
+      position:static;
+      
+    }
+    
